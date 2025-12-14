@@ -1,0 +1,25 @@
+# Python Caching & Byte-code
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Build & Distribution
+build/
+dist/
+*.egg-info/
+
+# IDE Files (PyCharm, VS Code)
+.idea/
+.vscode/
+
+# Operating System Files
+.DS_Store
+
+# Environment Variables (Sensitive Data)
+.env
